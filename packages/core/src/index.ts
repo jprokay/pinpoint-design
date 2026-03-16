@@ -5,6 +5,8 @@
 export { Pinpoint } from "./engine.js";
 export { FilesystemAdapter } from "./backends/filesystem.js";
 export { MemoryAdapter } from "./backends/memory.js";
+export { SupabaseAdapter } from "./backends/supabase.js";
+export type { SupabaseClient, SupabaseAdapterOptions } from "./backends/supabase.js";
 
 export type {
   PinComment,
